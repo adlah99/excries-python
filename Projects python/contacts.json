@@ -1,0 +1,19 @@
+{
+    "contacts": [
+        {
+            "name": "adla",
+            "age": "24",
+            "email": "adla@gmail.com"
+        },
+        {
+            "name": "serecn",
+            "age": "22",
+            "email": "serecn@gmail.com"
+        },
+        {
+            "name": "tim",
+            "age": "22",
+            "email": "tim@gmail.com"
+        }
+    ]
+}
